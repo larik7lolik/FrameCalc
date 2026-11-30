@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+publish/
+Setup/
+dist/
+Temp/
+
+# Local installer executable (published in GitHub Releases)
+Setup.exe
+
+# IDE / editor files
+.vs/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db

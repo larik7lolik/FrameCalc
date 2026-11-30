@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Setup</AssemblyName>
+    <RootNamespace>FrameCalc.Installer</RootNamespace>
+    <ApplicationIcon>..\FrameCalc\Resources\app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Title>Установка калькулятора каркасного дома</Title>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\publish\FrameCalc.exe" LogicalName="Setup.payload.exe" />
+  </ItemGroup>
+
+</Project>
